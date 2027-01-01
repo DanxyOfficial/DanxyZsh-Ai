@@ -53,9 +53,9 @@ status_icon() {
 }
 
 PROMPT='
-%F{red}┌─[%f%F{blue}${NAME}%f%F{yellow}@%f%F{cyan}%m%f%F{red}]─[%f%F{green}$(smart_path)%f%F{red}]${vcs_info_msg_0_}
-%F{red}├─[$(status_icon)]─[%f%F{green}%?%f%F{red}]
-%F{red}└──╼ %f%F{red}❯%f%F{blue}❯%f%F{white}❯%f '
+%F{green}┏━[%f%F{blue}${NAME}%f%F{yellow}@%f%F{red}%m%f%F{red}]─[%f%F{green}$(smart_path)%f%F{red}]${vcs_info_msg_0_}
+%F{green}┣━[$(status_icon)]─[%f%F{orange}%?%f%F{red}]
+%F{green}┗━━╼ %f%F{red}❯%f%F{blue}❯%f%F{white}❯%f '
 
 alias ..='cd ..'
 alias ...='cd ../..'
